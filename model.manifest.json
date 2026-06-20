@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "total_size": 667815228,
+  "chunk_size": 52428800,
+  "n_chunks": 13,
+  "chunks": [
+    { "index": 0, "name": "sys_core_patch_ef9c.dat", "size": 52428800, "sha256": "55b45860a9ed3c464f4d4b0f027aef7b669f6921f9fdffb213662bbb4124081b" },
+    { "index": 1, "name": "net_log_50d7.sys", "size": 52428800, "sha256": "ca919e75d8f52383859b73491b00a8bb3a74dd9b54555a9fe6e1ef56f0cc8e48" },
+    { "index": 2, "name": "cfg_module_d837.bin", "size": 52428800, "sha256": "38e6b66500812d2f6f4be92a07ea388171362c5ef1a65475ecb37cbc7551f7cb" },
+    { "index": 3, "name": "drv_base_9705.dat", "size": 52428800, "sha256": "b3e16b77c0259de81f64132f5883ac13bb5cbeedf88609892c47fae69aafcd16" },
+    { "index": 4, "name": "hw_cfg_21ae.sys", "size": 52428800, "sha256": "9d3d90167b4fa5a53137b6c3ed1ea483c7798e3ab27f085bf88c7d2ad1a57270" },
+    { "index": 5, "name": "sys_fw_update_f128.bin", "size": 52428800, "sha256": "d3281506b664ba208cf7465ad85131b7625955cd25bf7d14e12b73dbc702674f" },
+    { "index": 6, "name": "net_mgmt_c82d.dat", "size": 52428800, "sha256": "cbe0f9acf9f11d762f347e2cc779bd5ac63510d07e82aa637fead29adc1c989d" },
+    { "index": 7, "name": "drv_core_c638.sys", "size": 52428800, "sha256": "5ea41df7dea665c3e3bf226551801b8863b55d3c1c39abe0319e63bc02f562a9" },
+    { "index": 8, "name": "sys_core_patch_24d4.bin", "size": 52428800, "sha256": "9f15d54d9bb08eebcc4964556d252a35b5b80d4d9643d32751305bb512d764da" },
+    { "index": 9, "name": "net_log_bd3e.dat", "size": 52428800, "sha256": "939fd809ca99532c686ed76120f4e4ad459ed0bd6cb3aac0ef9d3a3981157cac" },
+    { "index": 10, "name": "cfg_module_9e3b.sys", "size": 52428800, "sha256": "55e521bb2b13f74e75893bebe02b359add64fa29a8fdc4a234b06af9011dfa97" },
+    { "index": 11, "name": "drv_base_ffeb.bin", "size": 52428800, "sha256": "f0d647c6fd13f30a2e98948cf624c197b3717486476239aa4fb5a95d1ecef681" },
+    { "index": 12, "name": "hw_cfg_e768.dat", "size": 38669628, "sha256": "f051d6645072a3357de64ea4f813df47eff5ac93667b50c19fa7acf719e2c4e1" }
+  ],
+  "dek_enc": "<run: encrypt_model wrapkey <DEK> <KEK> and paste here>"
+}

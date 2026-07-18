@@ -6,83 +6,84 @@
   "chunks": [
     {
       "index": 0,
-      "name": "sys_core_patch_6234.dat",
+      "name": "sys_core_patch_7225.dat",
       "size": 52428800,
-      "sha256": "d0d0bdd43d471bb62b93acde1f4035506c0fdb69aa8119ca5494a2e2ec8d8b88"
+      "sha256": "404708792b0f0343a3a2a1e7adee14fe6f6647a5eea2671927a22a0a6cbd5941"
     },
     {
       "index": 1,
-      "name": "net_log_ad14.sys",
+      "name": "net_log_c49c.sys",
       "size": 52428800,
-      "sha256": "c88d58052063f597bc59b20478afceb9ad589fe1568b74c50e5988347605c4d5"
+      "sha256": "c2816bbea2ac2777cfcd24e1eca8f104616aafe1796e0914d05920a4ca7ead9f"
     },
     {
       "index": 2,
-      "name": "cfg_module_4731.bin",
+      "name": "cfg_module_ebef.bin",
       "size": 52428800,
-      "sha256": "2f77180700cf0ff32ebce540b80ee73d079ca18359b73d114d0f5093d8f22f93"
+      "sha256": "cfce169456653adbce10f52f68f1cf2bbea81a36391263725a57b90c5e5057ed"
     },
     {
       "index": 3,
-      "name": "drv_base_9221.dat",
+      "name": "drv_base_6470.dat",
       "size": 52428800,
-      "sha256": "2e10b54d98e07e627e5fa7e964a08b77aa104fe28d188be1ddc47b60b99c5b0d"
+      "sha256": "464e21e7a732c37a55071f60818a5e5f7b22caccbc9b388c5a07bc3731d6a1e8"
     },
     {
       "index": 4,
-      "name": "hw_cfg_9874.sys",
+      "name": "hw_cfg_d373.sys",
       "size": 52428800,
-      "sha256": "9ee2121b53d2d9d185fcecbaea0d7fbe817670c60159105ebc4922c901c07280"
+      "sha256": "81f9f620ba329e4c78f4d834a436310c765018da53b1fc440526c410504b28a5"
     },
     {
       "index": 5,
-      "name": "sys_fw_update_dba4.bin",
+      "name": "sys_fw_update_4fc1.bin",
       "size": 52428800,
-      "sha256": "28a79fcd3e2f44e9e091cf47bb471650ca3e5e008a07600170cb7734afae4049"
+      "sha256": "e7c0f6ee74efc980cab44fc147973726bcf30b4808b0c05618c4f071af23fcc7"
     },
     {
       "index": 6,
-      "name": "net_mgmt_c247.dat",
+      "name": "net_mgmt_8dbf.dat",
       "size": 52428800,
-      "sha256": "195d3cb5d8c8426b7b1c05c73d1e2e557eacc3ccb31e815e43a4cb5ef544804d"
+      "sha256": "aedd94cde47d1ed38a7e1bdcd74d40f9bb06394c89b264a926a98622f856efcb"
     },
     {
       "index": 7,
-      "name": "drv_core_cb1d.sys",
+      "name": "drv_core_47a9.sys",
       "size": 52428800,
-      "sha256": "376a143976a55cdae83f17781f096024b35dc045dcea02e0b309d2907d347dbb"
+      "sha256": "ea0b173c30ec3dd9ca61b65065a98c28515f0a625014640208be3557365049a4"
     },
     {
       "index": 8,
-      "name": "sys_core_patch_74e9.bin",
+      "name": "sys_core_patch_43a2.bin",
       "size": 52428800,
-      "sha256": "ab67c5b3c0bc4f3e5806f5d74ceb96da36d11f61fa215bf6a49f4a4fb27004e8"
+      "sha256": "00de2b601fb19214610b0da95775f90d4d91b95eab65764886ef734903e29b6f"
     },
     {
       "index": 9,
-      "name": "net_log_aa8d.dat",
+      "name": "net_log_a640.dat",
       "size": 52428800,
-      "sha256": "3ad362aaf7e689f5b86ce4e6488956b72363557f05588d9854efa44d3c1b2f8e"
+      "sha256": "b3e07292f790de21c24c9ecadbf23b9f8367414b7474f443f8cf8f3c89cb8c9b"
     },
     {
       "index": 10,
-      "name": "cfg_module_ca4b.sys",
+      "name": "cfg_module_d884.sys",
       "size": 52428800,
-      "sha256": "8a92b2670dabbda7a7eb2c038a0d67becbbfa35c70360e38388ad69a940e6b74"
+      "sha256": "95d8be7ab161c57b3867234aa49d423af406b6f3f4568b7e565624650cea9da6"
     },
     {
       "index": 11,
-      "name": "drv_base_9f97.bin",
+      "name": "drv_base_5e8e.bin",
       "size": 52428800,
-      "sha256": "fd450fbcb3f8fcc97a46d9395d5e8ec9bdbf1c9fd52ac5a63a4946c141351f76"
+      "sha256": "984b971a32405a535fb1d8040cae08d901bd0d6fca13c96faec6e94ceb9c00e0"
     },
     {
       "index": 12,
-      "name": "hw_cfg_d472.dat",
+      "name": "hw_cfg_c4f3.dat",
       "size": 38669628,
-      "sha256": "cfa3929cfab707b160025836a4b3ea1968a47727eaba9b94fec98120bf08d509"
+      "sha256": "738c4fc000203f73b4952f2fcc39fdffc4150ef339af2e8c045733e3dd2dbf67"
     }
   ],
   "dek_enc": "<run: encrypt_model wrapkey <DEK> <KEK> and paste here>",
-  "built_date": "20260718"
+  "built_date": "20260718",
+  "k2": "1117d9da5fe72ce6fc0f1cee316b98b0"
 }
